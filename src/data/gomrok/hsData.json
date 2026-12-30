@@ -1,0 +1,2338 @@
+{
+  "sections": [
+    {
+      "section": "I",
+      "titleFa": "حیوانات زنده و محصولات حیوانی",
+      "chapters": "۰۱ تا ۰۵",
+      "examples": "گوشت، ماهی، میگو، لبنیات، عسل"
+    },
+    {
+      "section": "II",
+      "titleFa": "محصولات نباتی و کشاورزی",
+      "chapters": "۰۶ تا ۱۴",
+      "examples": "پسته، زعفران، خرما، کشمش، برنج، چای، قهوه، گندم"
+    },
+    {
+      "section": "III",
+      "titleFa": "چربی‌ها و روغن‌های حیوانی و نباتی",
+      "chapters": "۱۵",
+      "examples": "روغن زیتون، آفتابگردان، پالم، سویا"
+    },
+    {
+      "section": "IV",
+      "titleFa": "محصولات غذایی، نوشیدنی‌ها و توتون",
+      "chapters": "۱۶ تا ۲۴",
+      "examples": "رب گوجه، شکلات، بیسکویت، آبمیوه، شکر، خوراک دام"
+    },
+    {
+      "section": "V",
+      "titleFa": "محصولات معدنی و سوخت‌های نفتی",
+      "chapters": "۲۵ تا ۲۷",
+      "examples": "سیمان، سنگ‌آهن، سنگ مرمر، قیر، گازوئیل، کلینکر، گوگرد"
+    },
+    {
+      "section": "VI",
+      "titleFa": "محصولات شیمیایی و دارویی",
+      "chapters": "۲۸ تا ۳۸",
+      "examples": "متانول، اوره، آمونیاک، دارو، مواد شوینده، رنگ، آفت‌کش"
+    },
+    {
+      "section": "VII",
+      "titleFa": "پلاستیک، لاستیک و مصنوعات آن‌ها",
+      "chapters": "۳۹ تا ۴۰",
+      "examples": "پلی‌اتیلن، پلی‌پروپیلن، PVC، تایر خودرو، لوله پلاستیکی"
+    },
+    {
+      "section": "VIII",
+      "titleFa": "پوست، چرم و کیف و چمدان",
+      "chapters": "۴۱ تا ۴۳",
+      "examples": "سالامبور، چرم طبیعی، کیف و کمربند چرمی"
+    },
+    {
+      "section": "IX",
+      "titleFa": "چوب، زغال چوب و مصنوعات چوبی",
+      "chapters": "۴۴ تا ۴۶",
+      "examples": "الوار، تخته MDF، نئوپان، درب چوبی"
+    },
+    {
+      "section": "X",
+      "titleFa": "خمیر چوب، کاغذ و مقوا",
+      "chapters": "۴۷ تا ۴۹",
+      "examples": "کاغذ چاپ، کارتن بسته‌بندی، دستمال کاغذی، کتاب"
+    },
+    {
+      "section": "XI",
+      "titleFa": "مواد نسجی، پوشاک و فرش",
+      "chapters": "۵۰ تا ۶۳",
+      "examples": "فرش دستباف و ماشینی، نخ پنبه، پارچه، پوشاک"
+    },
+    {
+      "section": "XII",
+      "titleFa": "کفش، کلاه و محصولات مشابه",
+      "chapters": "۶۴ تا ۶۷",
+      "examples": "کفش چرمی و ورزشی، صندل"
+    },
+    {
+      "section": "XIII",
+      "titleFa": "مصنوعات سنگی، سرامیک و شیشه",
+      "chapters": "۶۸ تا ۷۰",
+      "examples": "کاشی و سرامیک، چینی بهداشتی، شیشه جام، ظروف شیشه‌ای"
+    },
+    {
+      "section": "XIV",
+      "titleFa": "مروارید، سنگ‌های قیمتی و فلزات گرانبها",
+      "chapters": "۷۱",
+      "examples": "طلا، نقره، فیروزه، زیورآلات"
+    },
+    {
+      "section": "XV",
+      "titleFa": "فلزات معمولی و مصنوعات آن‌ها",
+      "chapters": "۷۲ تا ۸۳",
+      "examples": "شمش فولاد، میلگرد، ورق فولادی، مس، آلومینیوم، روی، ابزار"
+    },
+    {
+      "section": "XVI",
+      "titleFa": "ماشین‌آلات، تجهیزات برقی و الکترونیک",
+      "chapters": "۸۴ تا ۸۵",
+      "examples": "لپ‌تاپ، موبایل، پمپ، کمپرسور، یخچال، ماشین لباسشویی، کابل"
+    },
+    {
+      "section": "XVII",
+      "titleFa": "وسایل نقلیه و تجهیزات حمل‌ونقل",
+      "chapters": "۸۶ تا ۸۹",
+      "examples": "خودرو سواری، کامیون، موتورسیکلت، دوچرخه، قطعات خودرو"
+    },
+    {
+      "section": "XVIII",
+      "titleFa": "ابزار دقیق، اپتیک و تجهیزات پزشکی",
+      "chapters": "۹۰ تا ۹۲",
+      "examples": "دستگاه‌های پزشکی، عینک، ساعت، کنتور و ابزار اندازه‌گیری"
+    },
+    {
+      "section": "XIX",
+      "titleFa": "اسلحه و مهمات",
+      "chapters": "۹۳",
+      "examples": "اقلام تحت کنترل ویژه و نظامی"
+    },
+    {
+      "section": "XX",
+      "titleFa": "کالاها و مصنوعات گوناگون",
+      "chapters": "۹۴ تا ۹۶",
+      "examples": "مبلمان، تشک، لوستر، اسباب‌بازی، نوشت‌افزار"
+    },
+    {
+      "section": "XXI",
+      "titleFa": "اشیای هنری و عتیقه‌جات",
+      "chapters": "۹۷",
+      "examples": "تابلوهای نقاشی، مجسمه‌های هنری، تمبر و کلکسیون"
+    }
+  ],
+  "codes": [
+    {
+      "code": "08025100",
+      "chapter": "08",
+      "nameFa": "پسته با پوست، تازه یا خشک",
+      "nameEn": "Pistachios, in shell, fresh or dried",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 6.2,
+      "usdMax": 9.8,
+      "permits": [
+        "قرنطینه نباتی",
+        "گواهی بهداشت و آفلاتوکسین",
+        "استاندارد"
+      ],
+      "notes": "ارزش پایه بر اساس رقم (اکبری، احمدآقایی، فندقی، کله‌قوچی)، انس و میزان خندان بودن در TSC تغییر می‌کند."
+    },
+    {
+      "code": "08025200",
+      "chapter": "08",
+      "nameFa": "مغز پسته (بدون پوست سخت)",
+      "nameEn": "Pistachios, shelled",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 12.5,
+      "usdMax": 21,
+      "permits": [
+        "قرنطینه نباتی",
+        "گواهی بهداشت",
+        "گواهی آفلاتوکسین"
+      ],
+      "notes": "خلال پسته و مغز سبز دارای زیرکدهای ملی مجزا و ارزش صادراتی بالاتری هستند."
+    },
+    {
+      "code": "09102000",
+      "chapter": "09",
+      "nameFa": "زعفران (سرگل، نگین، پوشال و پودر)",
+      "nameEn": "Saffron (stigmas and powder)",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 1100,
+      "usdMax": 1950,
+      "permits": [
+        "استاندارد اجباری",
+        "قرنطینه نباتی",
+        "گواهی بهداشت"
+      ],
+      "notes": "بسته‌بندی زیر ۳۰ گرم خرده‌فروشی و فله دارای عوارض و ارزش پایه متفاوتی در گمرک است."
+    },
+    {
+      "code": "08041010",
+      "chapter": "08",
+      "nameFa": "خرمای استعمران (سایر)",
+      "nameEn": "Dates, Sayer (Stamran)",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 1.25,
+      "usdMax": 2.1,
+      "permits": [
+        "قرنطینه نباتی",
+        "بهداشت"
+      ],
+      "notes": "خرمای پیارم ارزش بسیار بالاتری (حدود ۵ تا ۷ دلار) نسبت به زاهدی، کبکاب و استعمران دارد."
+    },
+    {
+      "code": "08041020",
+      "chapter": "08",
+      "nameFa": "خرمای کبکاب و مضافتی",
+      "nameEn": "Dates, Kabkab and Mazafati",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 1.15,
+      "usdMax": 2.4,
+      "permits": [
+        "قرنطینه نباتی",
+        "بهداشت"
+      ],
+      "notes": "برای خرمای مضافتی حمل با کانتینر یخچالی (Reefer) مرسوم است."
+    },
+    {
+      "code": "08062000",
+      "chapter": "08",
+      "nameFa": "کشمش (پلویی، تیزابی، آفتابی، طلایی)",
+      "nameEn": "Grapes, dried (Raisins)",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 1.45,
+      "usdMax": 2.85,
+      "permits": [
+        "قرنطینه نباتی",
+        "استاندارد",
+        "گواهی بهداشت"
+      ],
+      "notes": "کشمش سبز قلمی و طلایی نسبت به کشمش پلویی قهوه‌ای ارزش صادراتی بالاتری دارد."
+    },
+    {
+      "code": "08042000",
+      "chapter": "08",
+      "nameFa": "انجیر خشک (استهبان و درجه یک)",
+      "nameEn": "Figs, dried",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 4.5,
+      "usdMax": 9.2,
+      "permits": [
+        "قرنطینه نباتی",
+        "گواهی بهداشت"
+      ],
+      "notes": "سایز (۲A تا ۴A) و درصد دهان‌باز بودن تعیین‌کننده قیمت صادراتی است."
+    },
+    {
+      "code": "08021100",
+      "chapter": "08",
+      "nameFa": "بادام با پوست",
+      "nameEn": "Almonds, in shell",
+      "category": "کشاورزی و خشکبار",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 20,
+      "usdMin": 3.1,
+      "usdMax": 4.8,
+      "permits": [
+        "قرنطینه نباتی",
+        "جهاد کشاورزی"
+      ],
+      "notes": "مغز بادام در ردیف 08021200 با ارزش تقریبی ۶ تا ۱۰ دلار معامله می‌شود."
+    },
+    {
+      "code": "08023200",
+      "chapter": "08",
+      "nameFa": "مغز گردو",
+      "nameEn": "Walnuts, shelled",
+      "category": "کشاورزی و خشکبار",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 26,
+      "usdMin": 6.5,
+      "usdMax": 11.5,
+      "permits": [
+        "قرنطینه نباتی",
+        "جهاد کشاورزی"
+      ],
+      "notes": "درجه رنگ (سفید/روشن) و درصد دوتکه بودن بر قیمت موثر است."
+    },
+    {
+      "code": "08081000",
+      "chapter": "08",
+      "nameFa": "سیب درختی تازه",
+      "nameEn": "Apples, fresh",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.45,
+      "usdMax": 0.9,
+      "permits": [
+        "قرنطینه نباتی"
+      ],
+      "notes": "اقلام عمده صادراتی به هند، عراق، روسیه و کشورهای حوزه خلیج فارس."
+    },
+    {
+      "code": "08105000",
+      "chapter": "08",
+      "nameFa": "کیوی تازه",
+      "nameEn": "Kiwifruit, fresh",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.7,
+      "usdMax": 1.35,
+      "permits": [
+        "قرنطینه نباتی"
+      ],
+      "notes": "نیازمند رعایت دقیق شرایط دمایی کانتینر یخچالی و تایید بریکس."
+    },
+    {
+      "code": "08039000",
+      "chapter": "08",
+      "nameFa": "موز تازه",
+      "nameEn": "Bananas, fresh",
+      "category": "کشاورزی و خشکبار",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 5,
+      "usdMin": 0.65,
+      "usdMax": 1.15,
+      "permits": [
+        "قرنطینه نباتی",
+        "جهاد کشاورزی"
+      ],
+      "notes": "معمولاً در کارتن‌های ۱۳.۵ تا ۱۸ کیلویی وارد می‌شود."
+    },
+    {
+      "code": "04090000",
+      "chapter": "04",
+      "nameFa": "عسل طبیعی",
+      "nameEn": "Natural honey",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 3.5,
+      "usdMax": 7.5,
+      "permits": [
+        "دامپزشکی",
+        "بهداشت",
+        "استاندارد"
+      ],
+      "notes": "عسل‌های تک‌گل و سدر یا گون مرغوب دارای ارزش بالاتری هستند."
+    },
+    {
+      "code": "03061700",
+      "chapter": "03",
+      "nameFa": "میگو منجمد پرورشی",
+      "nameEn": "Frozen shrimps and prawns",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 4.8,
+      "usdMax": 8.5,
+      "permits": [
+        "دامپزشکی",
+        "گواهی بهداشت شیلات"
+      ],
+      "notes": "سایزبندی (۳۰/۴۰، ۴۰/۵۰، ۵۰/۶۰) قیمت هر کیلو را تعیین می‌کند."
+    },
+    {
+      "code": "07020000",
+      "chapter": "07",
+      "nameFa": "گوجه‌فرنگی تازه یا سردکرده",
+      "nameEn": "Tomatoes, fresh or chilled",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.35,
+      "usdMax": 0.75,
+      "permits": [
+        "قرنطینه نباتی"
+      ],
+      "notes": "ارزش پایه صادراتی در فصول مختلف سال تغییر می‌کند."
+    },
+    {
+      "code": "07031010",
+      "chapter": "07",
+      "nameFa": "پیاز تازه",
+      "nameEn": "Onions, fresh or chilled",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.22,
+      "usdMax": 0.5,
+      "permits": [
+        "قرنطینه نباتی"
+      ],
+      "notes": "در برخی مقاطع فصلی مشمول عوارض تنظیم بازار صادراتی می‌شود."
+    },
+    {
+      "code": "10019900",
+      "chapter": "10",
+      "nameFa": "گندم معمولی (خوراکی)",
+      "nameEn": "Wheat, other than durum",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 240,
+      "usdMax": 310,
+      "permits": [
+        "جهاد کشاورزی",
+        "قرنطینه نباتی",
+        "بهداشت"
+      ],
+      "notes": "کالای اساسی؛ معمولاً با ارز ترجیحی یا مصوبات خاص وارد می‌شود."
+    },
+    {
+      "code": "10059000",
+      "chapter": "10",
+      "nameFa": "ذرت دامی (فله)",
+      "nameEn": "Maize (corn), for animal feed",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 210,
+      "usdMax": 270,
+      "permits": [
+        "جهاد کشاورزی",
+        "قرنطینه نباتی"
+      ],
+      "notes": "یکی از بزرگ‌ترین اقلام فله وارداتی کشور برای صنعت دام و طیور."
+    },
+    {
+      "code": "10063010",
+      "chapter": "10",
+      "nameFa": "برنج سفید کامل (باسماتی و هندی/پاکستانی)",
+      "nameEn": "Semi-milled or wholly milled rice",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 0.85,
+      "usdMax": 1.45,
+      "permits": [
+        "جهاد کشاورزی",
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "مشمول ممنوعیت فصلی برداشت برنج داخل و مقررات تنظیم بازار."
+    },
+    {
+      "code": "09024000",
+      "chapter": "09",
+      "nameFa": "چای سیاه فله (بسته‌بندی بیش از ۳ کیلوگرم)",
+      "nameEn": "Black tea, bulk (>3 kg)",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 2.6,
+      "usdMax": 5.5,
+      "permits": [
+        "سازمان غذا و دارو",
+        "قرنطینه نباتی",
+        "استاندارد"
+      ],
+      "notes": "چای بسته‌بندی خرد زیر ۳ کیلو در ردیف 09023000 با حقوق ورودی بالاتر است."
+    },
+    {
+      "code": "09011100",
+      "chapter": "09",
+      "nameFa": "دانه قهوه سبز (بو نداده، کافئین‌دار)",
+      "nameEn": "Coffee, not roasted, not decaffeinated",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 5,
+      "usdMin": 3.4,
+      "usdMax": 7.2,
+      "permits": [
+        "سازمان غذا و دارو",
+        "قرنطینه نباتی"
+      ],
+      "notes": "تفاوت قیمت میان گونه روبوستا و عربیکا چشمگیر است."
+    },
+    {
+      "code": "09012100",
+      "chapter": "09",
+      "nameFa": "قهوه بو داده (برشته‌کاری‌شده)",
+      "nameEn": "Coffee, roasted, not decaffeinated",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 20,
+      "usdMin": 7.5,
+      "usdMax": 16,
+      "permits": [
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "قهوه بسته‌بندی خرد تجاری مشمول حقوق ورودی بالاتری نسبت به دانه سبز است."
+    },
+    {
+      "code": "12019000",
+      "chapter": "12",
+      "nameFa": "دانه سویا (روغن‌کشی و خوراک)",
+      "nameEn": "Soya beans",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 430,
+      "usdMax": 560,
+      "permits": [
+        "جهاد کشاورزی",
+        "قرنطینه نباتی"
+      ],
+      "notes": "کنجاله سویا در کد 23040000 قرار دارد."
+    },
+    {
+      "code": "15071000",
+      "chapter": "15",
+      "nameFa": "روغن سویا خام (فله)",
+      "nameEn": "Crude soya-bean oil",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 980,
+      "usdMax": 1280,
+      "permits": [
+        "سازمان غذا و دارو",
+        "جهاد کشاورزی",
+        "استاندارد"
+      ],
+      "notes": "ماده اولیه اصلی کارخانه‌های روغن‌نباتی کشور."
+    },
+    {
+      "code": "15121100",
+      "chapter": "15",
+      "nameFa": "روغن آفتابگردان خام",
+      "nameEn": "Crude sunflower-seed oil",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 960,
+      "usdMax": 1320,
+      "permits": [
+        "سازمان غذا و دارو",
+        "جهاد کشاورزی"
+      ],
+      "notes": "عمدتاً از روسیه و حوزه دریای سیاه وارد می‌شود."
+    },
+    {
+      "code": "17019910",
+      "chapter": "17",
+      "nameFa": "شکر سفید تصفیه‌شده",
+      "nameEn": "Refined white cane or beet sugar",
+      "category": "مواد غذایی",
+      "flow": "both",
+      "unit": "تن",
+      "dutyPercent": 4,
+      "usdMin": 560,
+      "usdMax": 720,
+      "permits": [
+        "جهاد کشاورزی",
+        "بهداشت"
+      ],
+      "notes": "واردات شکر خام در کد 17011400 انجام می‌شود."
+    },
+    {
+      "code": "20029010",
+      "chapter": "20",
+      "nameFa": "رب گوجه‌فرنگی (قوطی یا اسپتیک)",
+      "nameEn": "Tomato paste",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.95,
+      "usdMax": 1.55,
+      "permits": [
+        "استاندارد اجباری",
+        "سازمان غذا و دارو"
+      ],
+      "notes": "درصد بریکس (معمولاً ۲۷٪ یا ۳۶٪ اسپتیک) مبنای قیمت‌گذاری است."
+    },
+    {
+      "code": "18069000",
+      "chapter": "18",
+      "nameFa": "شکلات و فرآورده‌های کاکائویی",
+      "nameEn": "Chocolate and food preparations containing cocoa",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 2.2,
+      "usdMax": 5.8,
+      "permits": [
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "یکی از اقلام مهم صادراتی صنایع غذایی ایران به منطقه."
+    },
+    {
+      "code": "19053100",
+      "chapter": "19",
+      "nameFa": "بیسکویت شیرین",
+      "nameEn": "Sweet biscuits",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 1.4,
+      "usdMax": 3.1,
+      "permits": [
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "کیک و کلوچه نیز از اقلام پرتقاضا در بازارهای همسایه هستند."
+    },
+    {
+      "code": "20099000",
+      "chapter": "20",
+      "nameFa": "آبمیوه و کنسانتره مخلوط",
+      "nameEn": "Mixtures of fruit juices",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.75,
+      "usdMax": 1.85,
+      "permits": [
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "کنسانتره سیب (20097900) ارزش صادراتی بالاتری دارد."
+    },
+    {
+      "code": "21069090",
+      "chapter": "21",
+      "nameFa": "مکمل‌های غذایی و فرآورده‌های خوراکی ویژه",
+      "nameEn": "Food preparations not elsewhere specified",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 15,
+      "usdMin": 8,
+      "usdMax": 35,
+      "permits": [
+        "سازمان غذا و دارو"
+      ],
+      "notes": "واردات مستلزم دریافت IRC و مجوز قبلی غذا و دارو است."
+    },
+    {
+      "code": "25232900",
+      "chapter": "25",
+      "nameFa": "سیمان خاکستری پرتلند (کیسه یا فله)",
+      "nameEn": "Portland cement, grey",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 36,
+      "usdMax": 58,
+      "permits": [
+        "استاندارد اجباری"
+      ],
+      "notes": "قیمت صادراتی به مرز زمینی/دریایی و نوع بسته‌بندی (پاکتی یا جامبوبگ) وابسته است."
+    },
+    {
+      "code": "25231000",
+      "chapter": "25",
+      "nameFa": "کلینکر سیمان",
+      "nameEn": "Cement clinkers",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 26,
+      "usdMax": 42,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "عمده صادرات فله‌ای از بنادر جنوبی کشور انجام می‌شود."
+    },
+    {
+      "code": "25151200",
+      "chapter": "25",
+      "nameFa": "سنگ مرمر و تراورتن بریده (اسلب یا تایل)",
+      "nameEn": "Marble and travertine, cut into blocks/slabs",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "متر مربع",
+      "dutyPercent": 0,
+      "usdMin": 12,
+      "usdMax": 45,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "کوپ سنگ خام (25151100) بر حسب تن و سنگ فرآوری‌شده اغلب بر حسب متر مربع یا تن ارزیابی می‌شود."
+    },
+    {
+      "code": "25030000",
+      "chapter": "25",
+      "nameFa": "گوگرد (سولفور کلوخه یا گرانول)",
+      "nameEn": "Sulphur of all kinds",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 95,
+      "usdMax": 165,
+      "permits": [
+        "سامانه ثامن (در موارد مشمول پالایشی)",
+        "استاندارد"
+      ],
+      "notes": "نرخ پایه صادراتی همگام با قیمت‌های خاورمیانه تعدیل می‌شود."
+    },
+    {
+      "code": "26011200",
+      "chapter": "26",
+      "nameFa": "گندله سنگ‌آهن (تجمیع‌شده)",
+      "nameEn": "Iron ore pellets (agglomerated)",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 95,
+      "usdMax": 135,
+      "permits": [
+        "مجوز صادرات معدنی / پرداخت عوارض احتمالی"
+      ],
+      "notes": "ممکن است مشمول عوارض صادراتی خام‌فروشی طبق بخشنامه‌های سالانه باشد."
+    },
+    {
+      "code": "27132000",
+      "chapter": "27",
+      "nameFa": "قیر نفت (گرید ۶۰/۷۰، ۸۵/۱۰۰)",
+      "nameEn": "Petroleum bitumen",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 270,
+      "usdMax": 375,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "استاندارد اجباری"
+      ],
+      "notes": "پیش از اظهار در EPL باید پیش‌فاکتور صادراتی در سامانه ثامن (oil169.ir) ثبت و کد رهگیری دریافت شود."
+    },
+    {
+      "code": "27122000",
+      "chapter": "27",
+      "nameFa": "پارافین واکس جامد و مایع",
+      "nameEn": "Paraffin wax (<0.75% oil)",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 680,
+      "usdMax": 1120,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "استاندارد و آنالیز آزمایشگاهی"
+      ],
+      "notes": "درصد روغن (مثلاً ۱٪ تا ۵٪) و گرید خوراکی/صنعتی بر ارزش TSC تاثیر مستقیم دارد."
+    },
+    {
+      "code": "27101951",
+      "chapter": "27",
+      "nameFa": "روغن پایه و روانکارهای صنعتی (Base Oil)",
+      "nameEn": "Base oils and industrial lubricants",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 620,
+      "usdMax": 950,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "گواهی آنالیز آزمایشگاه استاندارد"
+      ],
+      "notes": "نظارت دقیق ستاد مبارزه با قاچاق و انطباق کامل با سامانه ثامن و گمرک اعمال می‌شود."
+    },
+    {
+      "code": "27101999",
+      "chapter": "27",
+      "nameFa": "سایر هیدروکربن‌ها و فرآورده‌های نفتی تصفیه‌شده",
+      "nameEn": "Other refined petroleum oils and hydrocarbons",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 480,
+      "usdMax": 840,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "آزمایشگاه استاندارد نفتی",
+        "کدینگ مواد"
+      ],
+      "notes": "نیازمند استعلام دقیق ماهیت در گمرک برای جلوگیری از اختلاط با سوخت یارانه‌ای."
+    },
+    {
+      "code": "27111200",
+      "chapter": "27",
+      "nameFa": "پروپان مایع (LPG)",
+      "nameEn": "Propane, liquefied",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 460,
+      "usdMax": 660,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "مجوز شرکت ملی نفت"
+      ],
+      "notes": "مرجع ارزش‌گذاری بر اساس قیمت فوب خلیج فارس (CP) است."
+    },
+    {
+      "code": "28141000",
+      "chapter": "28",
+      "nameFa": "آمونیاک بی‌آب",
+      "nameEn": "Anhydrous ammonia",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 310,
+      "usdMax": 520,
+      "permits": [
+        "مجوز ایمنی مواد خطرناک",
+        "سامانه ثامن (در موارد مشمول)"
+      ],
+      "notes": "حمل با کشتی‌های تخصصی و شرایط ایمنی بین‌المللی."
+    },
+    {
+      "code": "28151100",
+      "chapter": "28",
+      "nameFa": "سود سوزآور جامد (کاستیک سودا)",
+      "nameEn": "Sodium hydroxide (Caustic soda), solid",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 380,
+      "usdMax": 560,
+      "permits": [
+        "استاندارد",
+        "برگه اطلاعات ایمنی (MSDS)"
+      ],
+      "notes": "به‌صورت پرک در کیسه‌های ۲۵ کیلویی یا جامبوبگ صادر می‌شود."
+    },
+    {
+      "code": "29051100",
+      "chapter": "29",
+      "nameFa": "متانول (الکل متیلیک)",
+      "nameEn": "Methanol (methyl alcohol)",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 260,
+      "usdMax": 375,
+      "permits": [
+        "سامانه ثامن (در موارد مشمول)",
+        "استاندارد"
+      ],
+      "notes": "از بزرگ‌ترین اقلام صادراتی پتروشیمی ایران؛ قیمت متاثر از نشریات جهانی ICIS است."
+    },
+    {
+      "code": "29024300",
+      "chapter": "29",
+      "nameFa": "پارازایلین (آروماتیک)",
+      "nameEn": "p-Xylene",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 820,
+      "usdMax": 1080,
+      "permits": [
+        "استاندارد",
+        "MSDS"
+      ],
+      "notes": "ماده اولیه تولید PTA و الیاف پلی‌استر."
+    },
+    {
+      "code": "31021000",
+      "chapter": "31",
+      "nameFa": "کود اوره (پریل یا گرانول)",
+      "nameEn": "Urea (mineral or chemical fertiliser)",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 290,
+      "usdMax": 410,
+      "permits": [
+        "جهاد کشاورزی (کنترل تنظیم بازار داخل)",
+        "استاندارد"
+      ],
+      "notes": "ارزش پایه بر اساس فوب خلیج فارس و معاملات بورس کالا بروزرسانی می‌شود."
+    },
+    {
+      "code": "31052000",
+      "chapter": "31",
+      "nameFa": "کودهای شیمیایی مرکب (NPK)",
+      "nameEn": "Mineral/chemical fertilisers with N, P and K",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 4,
+      "usdMin": 520,
+      "usdMax": 920,
+      "permits": [
+        "مؤسسه تحقیقات خاک و آب (جهاد کشاورزی)"
+      ],
+      "notes": "درصد عناصر و حلالیت آب قیمت هر تن را تعیین می‌کند."
+    },
+    {
+      "code": "32089000",
+      "chapter": "32",
+      "nameFa": "رنگ‌های صنعتی و ساختمانی پایه حلال",
+      "nameEn": "Paints and varnishes based on synthetic polymers",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 15,
+      "usdMin": 2.1,
+      "usdMax": 6.5,
+      "permits": [
+        "استاندارد",
+        "MSDS"
+      ],
+      "notes": "شامل پوشش‌های اپوکسی، پلی‌یورتان و رنگ‌های خودرویی."
+    },
+    {
+      "code": "33049900",
+      "chapter": "33",
+      "nameFa": "محصولات آرایشی و مراقبت از پوست",
+      "nameEn": "Beauty or make-up and skin-care preparations",
+      "category": "دارو و بهداشتی",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 32,
+      "usdMin": 12,
+      "usdMax": 55,
+      "permits": [
+        "سازمان غذا و دارو (لیبل اصالت)"
+      ],
+      "notes": "مشمول حقوق ورودی بالا و کنترل‌های بهداشتی سخت‌گیرانه در واردات."
+    },
+    {
+      "code": "34025000",
+      "chapter": "34",
+      "nameFa": "مواد شوینده و پاک‌کننده بسته‌بندی خرد",
+      "nameEn": "Washing and cleaning preparations, retail",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.75,
+      "usdMax": 1.9,
+      "permits": [
+        "استاندارد",
+        "بهداشت"
+      ],
+      "notes": "پودر لباسشویی و مایع ظرفشویی صادرات عمده به کشورهای همسایه دارند."
+    },
+    {
+      "code": "39011000",
+      "chapter": "39",
+      "nameFa": "پلی‌اتیلن سبک (LDPE)",
+      "nameEn": "Polyethylene, specific gravity < 0.94 (LDPE)",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 1020,
+      "usdMax": 1290,
+      "permits": [
+        "استاندارد",
+        "گواهی آنالیز پتروشیمی"
+      ],
+      "notes": "بسته به گرید فیلم یا تزریقی و شرکت تولیدکننده قیمت‌گذاری می‌شود."
+    },
+    {
+      "code": "39012000",
+      "chapter": "39",
+      "nameFa": "پلی‌اتیلن سنگین (HDPE)",
+      "nameEn": "Polyethylene, specific gravity >= 0.94 (HDPE)",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 950,
+      "usdMax": 1180,
+      "permits": [
+        "استاندارد",
+        "بورس کالا/گواهی منشا"
+      ],
+      "notes": "پرکاربرد در تولید لوله، مخازن بادی و قطعات تزریقی."
+    },
+    {
+      "code": "39021000",
+      "chapter": "39",
+      "nameFa": "پلی‌پروپیلن (PP) گرید نساجی و تزریقی",
+      "nameEn": "Polypropylene",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 940,
+      "usdMax": 1220,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "یکی از پرفروش‌ترین گریدهای پلیمری در بازار صادراتی ترکیه و چین."
+    },
+    {
+      "code": "39041000",
+      "chapter": "39",
+      "nameFa": "پلی‌وینیل کلراید (PVC) سوسپانسیون",
+      "nameEn": "Poly(vinyl chloride), not mixed",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 760,
+      "usdMax": 980,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "ماده اولیه تولید پروفیل UPVC و لوله‌های ساختمانی."
+    },
+    {
+      "code": "39076100",
+      "chapter": "39",
+      "nameFa": "گرانول پت گرید بطری (PET)",
+      "nameEn": "Poly(ethylene terephthalate), high viscosity",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 890,
+      "usdMax": 1140,
+      "permits": [
+        "استاندارد",
+        "تاییدیه گرید غذایی"
+      ],
+      "notes": "مصرف اصلی در تولید پریفرم بطری آب و نوشیدنی."
+    },
+    {
+      "code": "40111000",
+      "chapter": "40",
+      "nameFa": "لاستیک (تایر) نو خودروی سواری",
+      "nameEn": "New pneumatic tyres, for motor cars",
+      "category": "خودرو و قطعات",
+      "flow": "import",
+      "unit": "حلقه / کیلوگرم",
+      "dutyPercent": 10,
+      "usdMin": 28,
+      "usdMax": 95,
+      "permits": [
+        "استاندارد اجباری"
+      ],
+      "notes": "تایر سنگین و اتوبوسی در کد 40112000 ارزش و حقوق ورودی متفاوت دارد."
+    },
+    {
+      "code": "30049090",
+      "chapter": "30",
+      "nameFa": "داروهای آماده مصرف بسته‌بندی خرد",
+      "nameEn": "Medicaments, put up for retail sale",
+      "category": "دارو و بهداشتی",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 25,
+      "usdMax": 320,
+      "permits": [
+        "سازمان غذا و دارو (ثبت منبع و IRC)",
+        "سامانه تی‌تک (TTAC)"
+      ],
+      "notes": "به‌دلیل تنوع گسترده داروها، ارزش بر اساس پیش‌فاکتور تاییدشده غذا و دارو تعیین می‌شود."
+    },
+    {
+      "code": "44071100",
+      "chapter": "44",
+      "nameFa": "چوب اره‌شده کاج و نراد (روسی)",
+      "nameEn": "Coniferous wood (pine), sawn lengthwise",
+      "category": "چوب و کاغذ",
+      "flow": "import",
+      "unit": "متر مکعب",
+      "dutyPercent": 5,
+      "usdMin": 210,
+      "usdMax": 320,
+      "permits": [
+        "قرنطینه نباتی"
+      ],
+      "notes": "به‌صورت گسترده از روسیه برای صنعت مبلمان و ساختمان وارد می‌شود."
+    },
+    {
+      "code": "44111400",
+      "chapter": "44",
+      "nameFa": "تخته فیبر با چگالی متوسط (MDF)",
+      "nameEn": "Medium density fibreboard (MDF)",
+      "category": "چوب و کاغذ",
+      "flow": "both",
+      "unit": "تن / متر مکعب",
+      "dutyPercent": 15,
+      "usdMin": 340,
+      "usdMax": 520,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "روکش ملامینه یا های‌گلاس ارزش بیشتری دارد."
+    },
+    {
+      "code": "48025600",
+      "chapter": "48",
+      "nameFa": "کاغذ تحریر و چاپ (A4 و شیت)",
+      "nameEn": "Uncoated paper for writing/printing",
+      "category": "چوب و کاغذ",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 5,
+      "usdMin": 820,
+      "usdMax": 1120,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "گرماژ (۷۰ یا ۸۰ گرم) و نوع بسته‌بندی بر ارزش گمرکی تاثیر دارد."
+    },
+    {
+      "code": "48191000",
+      "chapter": "48",
+      "nameFa": "کارتن و جعبه‌های مقوایی کنگره‌دار",
+      "nameEn": "Cartons, boxes and cases, corrugated paper",
+      "category": "چوب و کاغذ",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.9,
+      "usdMax": 1.5,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "معمولاً ۳ لایه یا ۵ لایه برای بسته‌بندی صادراتی خشکبار و میوه."
+    },
+    {
+      "code": "52051200",
+      "chapter": "52",
+      "nameFa": "نخ پنبه تابیده (رینگ و اوپن‌اند)",
+      "nameEn": "Cotton yarn, single, uncombed",
+      "category": "نساجی و فرش",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 5,
+      "usdMin": 2.8,
+      "usdMax": 4.5,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "نمره نخ (مثلاً ۲۰، ۳۰ یا ۴۰) نرخ قیمت را مشخص می‌کند."
+    },
+    {
+      "code": "57011000",
+      "chapter": "57",
+      "nameFa": "فرش دستباف پشمی ایران",
+      "nameEn": "Carpets and floor coverings, knotted, of wool",
+      "category": "نساجی و فرش",
+      "flow": "export",
+      "unit": "متر مربع",
+      "dutyPercent": 0,
+      "usdMin": 120,
+      "usdMax": 1400,
+      "permits": [
+        "مرکز ملی فرش / کارشناسی ارزش هنری"
+      ],
+      "notes": "فرش‌های ابریشمی قم و تبریز در کد 57019000 ارزش بسیار بالاتری دارند."
+    },
+    {
+      "code": "57024200",
+      "chapter": "57",
+      "nameFa": "فرش ماشینی (پرزدار اکریلیک و پلی‌استر)",
+      "nameEn": "Carpets, woven, man-made textile materials",
+      "category": "نساجی و فرش",
+      "flow": "export",
+      "unit": "متر مربع",
+      "dutyPercent": 0,
+      "usdMin": 7.5,
+      "usdMax": 24,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "شانه و تراکم (۵۰۰، ۷۰۰، ۱۲۰۰، ۱۵۰۰ شانه) تعیین‌کننده قیمت است."
+    },
+    {
+      "code": "69072100",
+      "chapter": "69",
+      "nameFa": "کاشی و سرامیک پرسلانی (جذب آب زیر ۰.۵٪)",
+      "nameEn": "Ceramic tiles and flags, porcelain",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "متر مربع",
+      "dutyPercent": 0,
+      "usdMin": 3.5,
+      "usdMax": 9.8,
+      "permits": [
+        "استاندارد اجباری"
+      ],
+      "notes": "سایز اسلب و کالیبره/پولیش بودن قیمت صادراتی را بالا می‌برد."
+    },
+    {
+      "code": "69101000",
+      "chapter": "69",
+      "nameFa": "چینی بهداشتی (روشویی و توالت فرنگی)",
+      "nameEn": "Ceramic sinks, washbasins, baths and toilets",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "کیلوگرم / عدد",
+      "dutyPercent": 0,
+      "usdMin": 1.4,
+      "usdMax": 3.2,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "برند و نوع لعاب در ارزیابی صادراتی موثر است."
+    },
+    {
+      "code": "70052900",
+      "chapter": "70",
+      "nameFa": "شیشه جام فلوت ساختمانی",
+      "nameEn": "Non-wired float glass, clear",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 260,
+      "usdMax": 420,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "ضخامت شیشه (۴ تا ۱۰ میل) در ارزش‌گذاری لحاظ می‌شود."
+    },
+    {
+      "code": "72071100",
+      "chapter": "72",
+      "nameFa": "شمش فولادی (بیلت و بلوم)",
+      "nameEn": "Semi-finished products of iron/steel (billet)",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 440,
+      "usdMax": 540,
+      "permits": [
+        "استاندارد",
+        "عوارض احتمالی زنجیره فولاد"
+      ],
+      "notes": "قیمت بر مبنای میانگین فوب خلیج فارس و بورس کالای ایران تعیین می‌شود."
+    },
+    {
+      "code": "72071200",
+      "chapter": "72",
+      "nameFa": "تختال فولادی (اسلب)",
+      "nameEn": "Semi-finished products of steel (slab)",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 460,
+      "usdMax": 565,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "ماده اولیه تولید ورق‌های گرم نوردشده."
+    },
+    {
+      "code": "72142000",
+      "chapter": "72",
+      "nameFa": "میلگرد آجدار ساختمانی (A2 / A3)",
+      "nameEn": "Reinforcing bars of iron or steel (Rebar)",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 495,
+      "usdMax": 590,
+      "permits": [
+        "استاندارد اجباری",
+        "گواهی آنالیز ذوب"
+      ],
+      "notes": "سایز (۸ تا ۳۲ میلی‌متر) و کارخانه تولیدکننده (ذوب‌آهن، خراسان و...) درج می‌شود."
+    },
+    {
+      "code": "72139100",
+      "chapter": "72",
+      "nameFa": "میلگرد کلاف (وایرراد)",
+      "nameEn": "Wire rod of iron or non-alloy steel",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 510,
+      "usdMax": 615,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "در سایزهای ۵.۵ تا ۱۰ میلی‌متر برای مفتول و صنایع کشش."
+    },
+    {
+      "code": "72083900",
+      "chapter": "72",
+      "nameFa": "ورق فولادی نورد گرم (ورق سیاه)",
+      "nameEn": "Flat-rolled products of iron/steel, hot-rolled",
+      "category": "فلزات و فولاد",
+      "flow": "both",
+      "unit": "تن",
+      "dutyPercent": 5,
+      "usdMin": 540,
+      "usdMax": 690,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "گریدهایی نظیر ST37 و ST52 دارای ارزش‌های مجزا هستند."
+    },
+    {
+      "code": "72104900",
+      "chapter": "72",
+      "nameFa": "ورق فولادی گالوانیزه",
+      "nameEn": "Flat-rolled steel, zinc-coated (galvanised)",
+      "category": "فلزات و فولاد",
+      "flow": "both",
+      "unit": "تن",
+      "dutyPercent": 10,
+      "usdMin": 720,
+      "usdMax": 940,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "ضخامت کوتینگ روی (Z100 تا Z275) قیمت را تعیین می‌کند."
+    },
+    {
+      "code": "72163200",
+      "chapter": "72",
+      "nameFa": "تیرآهن IPE ساختمانی",
+      "nameEn": "I sections of iron or non-alloy steel",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 530,
+      "usdMax": 650,
+      "permits": [
+        "استاندارد اجباری"
+      ],
+      "notes": "سایزهای ۱۴، ۱۶ و ۱۸ پرتقاضاترین اقلام در صادرات منطقه‌ای هستند."
+    },
+    {
+      "code": "74031100",
+      "chapter": "74",
+      "nameFa": "کاتد مس تصفیه‌شده (۹۹.۹۹٪)",
+      "nameEn": "Cathodes and sections of cathodes, refined copper",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 8600,
+      "usdMax": 10200,
+      "permits": [
+        "استاندارد",
+        "گواهی عیار آزمایشگاهی"
+      ],
+      "notes": "ارزش پایه مستقیماً بر مبنای قیمت روز بورس فلزات لندن (LME) تعیین می‌شود."
+    },
+    {
+      "code": "76011000",
+      "chapter": "76",
+      "nameFa": "شمش آلومینیوم خالص غیرآلیاژی",
+      "nameEn": "Aluminium, not alloyed, unwrought",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 2250,
+      "usdMax": 2750,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "قیمت تابعی از نرخ LME + پرمیوم منطقه‌ای است."
+    },
+    {
+      "code": "79011100",
+      "chapter": "79",
+      "nameFa": "شمش روی خالص (۹۹.۹۹٪)",
+      "nameEn": "Zinc, not alloyed (≥99.99%)",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 2550,
+      "usdMax": 3150,
+      "permits": [
+        "استاندارد",
+        "آنالیز عیار"
+      ],
+      "notes": "مبتنی بر قیمت LME محاسبه و تسویه می‌شود."
+    },
+    {
+      "code": "73063000",
+      "chapter": "73",
+      "nameFa": "لوله و پروفیل فولادی درزجوش",
+      "nameEn": "Welded tubes and pipes of iron or steel",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 620,
+      "usdMax": 840,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "در ساخت و ساز و انتقال آب کاربرد وسیعی دارد."
+    },
+    {
+      "code": "84713000",
+      "chapter": "84",
+      "nameFa": "لپ‌تاپ، نوت‌بوک و تبلت (قابل حمل)",
+      "nameEn": "Portable automatic data processing machines (laptops)",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 240,
+      "usdMax": 1950,
+      "permits": [
+        "استاندارد",
+        "شناسه کالا و ره‌گیری گارانتی"
+      ],
+      "notes": "ارزش گمرکی در TSC بر اساس برند، مدل پردازنده، رم و حافظه به‌صورت دقیق تفکیک شده است."
+    },
+    {
+      "code": "84715000",
+      "chapter": "84",
+      "nameFa": "واحد پردازش داده (سرور و کیس کامپیوتر)",
+      "nameEn": "Processing units for ADP machines",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 180,
+      "usdMax": 4500,
+      "permits": [
+        "استاندارد",
+        "مجوز افتا (برای تجهیزات شبکه خاص)"
+      ],
+      "notes": "سرورهای دیتاسنتری ممکن است بسته به برند ارزش بسیار بالاتری داشته باشند."
+    },
+    {
+      "code": "85171300",
+      "chapter": "85",
+      "nameFa": "گوشی تلفن همراه هوشمند (اسمارت‌فون)",
+      "nameEn": "Smartphones for cellular networks",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 4,
+      "usdMin": 85,
+      "usdMax": 1350,
+      "permits": [
+        "رجیستری همتا (کد IMEI)",
+        "رگولاتوری",
+        "استاندارد"
+      ],
+      "notes": "تعرفه و حقوق ورودی گوشی‌های بالای ۶۰۰ دلار طبق قوانین بودجه سالانه متفاوت است."
+    },
+    {
+      "code": "85176200",
+      "chapter": "85",
+      "nameFa": "تجهیزات شبکه، مودم، روتر و سوئیچ",
+      "nameEn": "Machines for reception/transmission of data (routers)",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 18,
+      "usdMax": 650,
+      "permits": [
+        "سازمان تنظیم مقررات (رگولاتوری)",
+        "استاندارد"
+      ],
+      "notes": "ثبت شماره سریال در سامانه همتا/رگولاتوری برای برخی تجهیزات الزامی است."
+    },
+    {
+      "code": "85287200",
+      "chapter": "85",
+      "nameFa": "تلویزیون رنگی هوشمند (LED / OLED)",
+      "nameEn": "Reception apparatus for television, colour",
+      "category": "لوازم خانگی",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 55,
+      "usdMin": 120,
+      "usdMax": 1450,
+      "permits": [
+        "استاندارد اجباری",
+        "گروه کالایی ممنوعه/محدود در برخی سال‌ها"
+      ],
+      "notes": "واردات تجاری تلویزیون کامل معمولاً ممنوع یا با حقوق ورودی بسیار بالاست؛ قطعات SKD/CKD تعرفه تولیدی دارند."
+    },
+    {
+      "code": "84181000",
+      "chapter": "84",
+      "nameFa": "یخچال فریزر دوقلو و ساید بای ساید",
+      "nameEn": "Combined refrigerator-freezers",
+      "category": "لوازم خانگی",
+      "flow": "both",
+      "unit": "دستگاه",
+      "dutyPercent": 55,
+      "usdMin": 260,
+      "usdMax": 1100,
+      "permits": [
+        "استاندارد اجباری و برچسب انرژی"
+      ],
+      "notes": "در صادرات به کشورهای همسایه ظرفیت لیتر و برند در ارزش TSC درج می‌شود."
+    },
+    {
+      "code": "84501100",
+      "chapter": "84",
+      "nameFa": "ماشین لباسشویی تمام اتوماتیک (زیر ۱۰ کیلو)",
+      "nameEn": "Fully-automatic washing machines (<=10 kg)",
+      "category": "لوازم خانگی",
+      "flow": "both",
+      "unit": "دستگاه",
+      "dutyPercent": 55,
+      "usdMin": 190,
+      "usdMax": 480,
+      "permits": [
+        "استاندارد اجباری و برچسب انرژی"
+      ],
+      "notes": "اقلام تولید داخل به عراق و آسیای میانه صادر می‌شوند."
+    },
+    {
+      "code": "84151000",
+      "chapter": "84",
+      "nameFa": "کولر گازی و اسپلیت دیواری",
+      "nameEn": "Air conditioning machines, wall/window types",
+      "category": "لوازم خانگی",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 32,
+      "usdMin": 220,
+      "usdMax": 680,
+      "permits": [
+        "استاندارد و برچسب انرژی",
+        "محیط زیست (مبرد سازگار)"
+      ],
+      "notes": "ظرفیت BTU (۱۲۰۰۰ تا ۳۶۰۰۰) مبنای ارزش‌گذاری در TSC است."
+    },
+    {
+      "code": "84137000",
+      "chapter": "84",
+      "nameFa": "پمپ‌های سانتریفیوژ آب و صنعتی",
+      "nameEn": "Centrifugal pumps",
+      "category": "ماشین‌آلات",
+      "flow": "both",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 45,
+      "usdMax": 4500,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "قدرت موتور، هد و دبی پمپ تعیین‌کننده ارزش دلاری است."
+    },
+    {
+      "code": "84148000",
+      "chapter": "84",
+      "nameFa": "کمپرسور هوا و گاز صنعتی",
+      "nameEn": "Air or gas compressors",
+      "category": "ماشین‌آلات",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 350,
+      "usdMax": 18000,
+      "permits": [
+        "استاندارد",
+        "دفتر تخصصی وزارت صمت"
+      ],
+      "notes": "واردات مستعمل نیازمند مجوز کمیسیون ماده ۱ و سال ساخت مجاز است."
+    },
+    {
+      "code": "84295200",
+      "chapter": "84",
+      "nameFa": "بیل مکانیکی زنجیری (۳۶۰ درجه)",
+      "nameEn": "Excavators with 360° revolving superstructure",
+      "category": "ماشین‌آلات",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 45000,
+      "usdMax": 240000,
+      "permits": [
+        "راهور/مجوز ماشین‌آلات راه‌سازی",
+        "استاندارد"
+      ],
+      "notes": "واردات ماشین‌آلات راه‌سازی مستعمل تا سن مجاز مصوب هیئت وزیران آزاد بوده است."
+    },
+    {
+      "code": "84433100",
+      "chapter": "84",
+      "nameFa": "چاپگر و دستگاه چندکاره اداری",
+      "nameEn": "Multifunction printers/copiers/scanners",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 110,
+      "usdMax": 1800,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "تجهیزات چاپ صنعتی بزرگ در ردیف 84431300 دسته‌بندی می‌شوند."
+    },
+    {
+      "code": "84798990",
+      "chapter": "84",
+      "nameFa": "ماشین‌آلات خطوط تولید و دستگاه‌های صنعتی ویژه",
+      "nameEn": "Other industrial machines and mechanical appliances",
+      "category": "ماشین‌آلات",
+      "flow": "import",
+      "unit": "دستگاه / خط",
+      "dutyPercent": 4,
+      "usdMin": 2500,
+      "usdMax": 150000,
+      "permits": [
+        "جواز تاسیس/پروانه بهره‌برداری",
+        "استاندارد"
+      ],
+      "notes": "بسیاری از خطوط تولید واحدهای صنعتی با معافیت حقوق ورودی یا حقوق پایه ۴٪ ترخیص می‌شوند."
+    },
+    {
+      "code": "85015200",
+      "chapter": "85",
+      "nameFa": "الکتروموتور سه‌فاز AC (۷۵۰ وات تا ۷۵ کیلووات)",
+      "nameEn": "AC motors, multi-phase, 750W–75kW",
+      "category": "ماشین‌آلات",
+      "flow": "both",
+      "unit": "دستگاه",
+      "dutyPercent": 10,
+      "usdMin": 65,
+      "usdMax": 2800,
+      "permits": [
+        "استاندارد اجباری"
+      ],
+      "notes": "رتبه بازدهی انرژی (IE2/IE3) و توان کیلووات مبنای قیمت است."
+    },
+    {
+      "code": "85044000",
+      "chapter": "85",
+      "nameFa": "اینورتر خورشیدی، UPS و مبدل برق استاتیک",
+      "nameEn": "Static converters (inverters, UPS, chargers)",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 5,
+      "usdMin": 35,
+      "usdMax": 3200,
+      "permits": [
+        "استاندارد",
+        "ساتبا (در پروژه‌های خورشیدی)"
+      ],
+      "notes": "پنل‌های خورشیدی فتوولتائیک در ردیف 85414300 قرار دارند."
+    },
+    {
+      "code": "85076000",
+      "chapter": "85",
+      "nameFa": "باتری لیتیوم-یون (صنعتی، خودرو برقی و ذخیره انرژی)",
+      "nameEn": "Lithium-ion accumulators (batteries)",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "کیلوگرم / عدد",
+      "dutyPercent": 5,
+      "usdMin": 18,
+      "usdMax": 450,
+      "permits": [
+        "استاندارد",
+        "MSDS حمل کالای خطرناک (کلاس ۹)"
+      ],
+      "notes": "حمل هوایی و دریایی باتری لیتیومی نیازمند برچسب‌گذاری تخصصی UN3480 است."
+    },
+    {
+      "code": "85414300",
+      "chapter": "85",
+      "nameFa": "پنل خورشیدی فتوولتائیک",
+      "nameEn": "Photovoltaic cells assembled in modules/panels",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "عدد / کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 55,
+      "usdMax": 165,
+      "permits": [
+        "استاندارد",
+        "ساتبا"
+      ],
+      "notes": "ارزش اغلب بر حسب دلار به ازای هر وات ($0.10 – $0.18 / W) بررسی می‌شود."
+    },
+    {
+      "code": "85444900",
+      "chapter": "85",
+      "nameFa": "سیم و کابل برق عایق‌بندی‌شده (تا ۱۰۰۰ ولت)",
+      "nameEn": "Electric conductors/cables, <=1000V",
+      "category": "فلزات و فولاد",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 6800,
+      "usdMax": 11200,
+      "permits": [
+        "استاندارد اجباری"
+      ],
+      "notes": "قیمت تابعی مستقیم از وزن مس یا آلومینیوم مصرفی در کابل است."
+    },
+    {
+      "code": "85423100",
+      "chapter": "85",
+      "nameFa": "مدار مجتمع الکترونیکی (پردازنده و میکروکنترلر)",
+      "nameEn": "Electronic integrated circuits (processors/controllers)",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "عدد / کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 1.5,
+      "usdMax": 350,
+      "permits": [
+        "استاندارد کیفی"
+      ],
+      "notes": "تجهیزات اصلی بردهای الکترونیکی، صنعتی و کامپیوتری."
+    },
+    {
+      "code": "87032300",
+      "chapter": "87",
+      "nameFa": "خودرو سواری بنزینی (۱۵۰۰ تا ۳۰۰۰ سی‌سی)",
+      "nameEn": "Passenger cars, spark-ignition, 1500–3000cc",
+      "category": "خودرو و قطعات",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 95,
+      "usdMin": 11500,
+      "usdMax": 35000,
+      "permits": [
+        "ثبت سفارش واردات خودرو",
+        "استاندارد و محیط زیست",
+        "خدمات پس از فروش"
+      ],
+      "notes": "حقوق ورودی خودرو بسته به حجم موتور، برقی/هیبریدی بودن و قانون بودجه سالانه بین ۴٪ تا بیش از ۱۰۰٪ متغیر است."
+    },
+    {
+      "code": "87038000",
+      "chapter": "87",
+      "nameFa": "خودرو سواری تمام برقی (EV)",
+      "nameEn": "Passenger cars, electric motor only",
+      "category": "خودرو و قطعات",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 4,
+      "usdMin": 10500,
+      "usdMax": 42000,
+      "permits": [
+        "استاندارد",
+        "تاییدیه خدمات پس از فروش",
+        "شارژر و راهور"
+      ],
+      "notes": "از حمایت تعرفه‌ای پایین‌تر نسبت به خودروهای بنزینی برخوردار است."
+    },
+    {
+      "code": "87012100",
+      "chapter": "87",
+      "nameFa": "کشنده جاده‌ای (تریلی / کامیون دیزلی)",
+      "nameEn": "Road tractors for semi-trailers (diesel)",
+      "category": "خودرو و قطعات",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 10,
+      "usdMin": 42000,
+      "usdMax": 115000,
+      "permits": [
+        "سازمان راهداری و حمل‌ونقل",
+        "استاندارد و محیط زیست"
+      ],
+      "notes": "در طرح‌های نوسازی ناوگان با اسقاط کامیون فرسوده مشمول تخفیف حقوق ورودی می‌شود."
+    },
+    {
+      "code": "87089900",
+      "chapter": "87",
+      "nameFa": "قطعات و لوازم یدکی خودرو (متفرقه)",
+      "nameEn": "Other parts and accessories of motor vehicles",
+      "category": "خودرو و قطعات",
+      "flow": "both",
+      "unit": "کیلوگرم",
+      "dutyPercent": 15,
+      "usdMin": 4.5,
+      "usdMax": 32,
+      "permits": [
+        "استاندارد اجباری",
+        "شناسه کالا و رهگیری"
+      ],
+      "notes": "قطعات ایمنی نظیر لنت ترمز (87083000) و فیلترها دارای کنترل استاندارد سخت‌گیرانه هستند."
+    },
+    {
+      "code": "90189000",
+      "chapter": "90",
+      "nameFa": "تجهیزات و دستگاه‌های تخصصی پزشکی و جراحی",
+      "nameEn": "Medical, surgical or veterinary instruments",
+      "category": "دارو و بهداشتی",
+      "flow": "import",
+      "unit": "دستگاه / کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 45,
+      "usdMax": 18500,
+      "permits": [
+        "اداره کل تجهیزات پزشکی (imed.ir)"
+      ],
+      "notes": "بدون ثبت کد IRC در سامانه تجهیزات پزشکی امکان ثبت سفارش وجود ندارد."
+    },
+    {
+      "code": "90211000",
+      "chapter": "90",
+      "nameFa": "تجهیزات ارتوپدی و پروتزهای پزشکی",
+      "nameEn": "Orthopaedic or fracture appliances",
+      "category": "دارو و بهداشتی",
+      "flow": "import",
+      "unit": "عدد / کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 35,
+      "usdMax": 2400,
+      "permits": [
+        "اداره کل تجهیزات پزشکی (imed.ir)"
+      ],
+      "notes": "اغلب با نرخ ترجیحی یا حقوق پایه ۴٪ ترخیص می‌شوند."
+    },
+    {
+      "code": "94036000",
+      "chapter": "94",
+      "nameFa": "مبلمان چوبی منزل و اداری",
+      "nameEn": "Other wooden furniture",
+      "category": "لوازم خانگی",
+      "flow": "both",
+      "unit": "عدد / کیلوگرم",
+      "dutyPercent": 55,
+      "usdMin": 85,
+      "usdMax": 1200,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "در صادرات به کشورهای همسایه معمولاً به‌صورت دمونتاژ بسته‌بندی می‌شود."
+    },
+    {
+      "code": "95030000",
+      "chapter": "95",
+      "nameFa": "اسباب‌بازی و لوازم سرگرمی کودکان",
+      "nameEn": "Toys, reduced-size models and puzzles",
+      "category": "لوازم خانگی",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 40,
+      "usdMin": 4.5,
+      "usdMax": 18,
+      "permits": [
+        "استاندارد اجباری اسباب‌بازی",
+        "شورای نظارت بر اسباب‌بازی"
+      ],
+      "notes": "کالای مشمول گروه کنترل‌شده و تست ایمنی مواد شیمیایی در گمرک است."
+    },
+    {
+      "code": "71081200",
+      "chapter": "71",
+      "nameFa": "شمش طلا (غیرپولی، خلوص بالا)",
+      "nameEn": "Gold, unwrought, non-monetary",
+      "category": "فلزات و فولاد",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 82000,
+      "usdMax": 98000,
+      "permits": [
+        "بانک مرکزی / مقررات رفع تعهد ارزی صادراتی"
+      ],
+      "notes": "از روش‌های متداول رفع تعهد ارزی صادرکنندگان؛ ارزش بر مبنای انس جهانی لحظه‌ای است."
+    },
+    {
+      "code": "22021000",
+      "chapter": "22",
+      "nameFa": "نوشیدنی‌های غیرالکلی و آب معدنی طعم‌دار",
+      "nameEn": "Waters with added sugar or flavour",
+      "category": "مواد غذایی",
+      "flow": "export",
+      "unit": "لیتر / کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 0.35,
+      "usdMax": 0.9,
+      "permits": [
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "صادرات آب آشامیدنی و نوشابه به عراق و افغانستان حجم بالایی دارد."
+    },
+    {
+      "code": "23040000",
+      "chapter": "23",
+      "nameFa": "کنجاله سویا (خوراک دام و طیور)",
+      "nameEn": "Soyabean oil-cake (meal)",
+      "category": "مواد غذایی",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 360,
+      "usdMax": 520,
+      "permits": [
+        "جهاد کشاورزی",
+        "دامپزشکی",
+        "قرنطینه نباتی"
+      ],
+      "notes": "بیشترین واردات به بندر امام خمینی و از کشورهای برزیل و آرژانتین انجام می‌شود."
+    },
+    {
+      "code": "25059000",
+      "chapter": "25",
+      "nameFa": "سیلیس و ماسه طبیعی صنعتی",
+      "nameEn": "Natural sands, other than silica <0.9",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 18,
+      "usdMax": 55,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "مصرف اصلی در صنایع شیشه، ریخته‌گری و سرامیک."
+    },
+    {
+      "code": "25161100",
+      "chapter": "25",
+      "nameFa": "گرانیت خام (کوپ)",
+      "nameEn": "Granite, crude or roughly trimmed",
+      "category": "معدن و مصالح",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 65,
+      "usdMax": 185,
+      "permits": [
+        "عوارض صادرات سنگ خام در برخی فصول"
+      ],
+      "notes": "سنگ گرانیت فرآوری‌شده ارزش افزوده بالاتری دارد."
+    },
+    {
+      "code": "28170010",
+      "chapter": "28",
+      "nameFa": "اکسید روی (پودر صنعتی)",
+      "nameEn": "Zinc oxide",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 2100,
+      "usdMax": 2950,
+      "permits": [
+        "استاندارد",
+        "MSDS"
+      ],
+      "notes": "خلوص ۹۹٪ به بالا در صنعت لاستیک‌سازی و سرامیک پرکاربرد است."
+    },
+    {
+      "code": "28362000",
+      "chapter": "28",
+      "nameFa": "کربنات سدیم (سودا اش سنگین و سبک)",
+      "nameEn": "Disodium carbonate (Soda ash)",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 220,
+      "usdMax": 340,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "ماده اولیه صنایع شیشه، شوینده و کاغذسازی."
+    },
+    {
+      "code": "29173600",
+      "chapter": "29",
+      "nameFa": "اسید ترفتالیک خالص (PTA)",
+      "nameEn": "Terephthalic acid and its salts (PTA)",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 710,
+      "usdMax": 910,
+      "permits": [
+        "استاندارد",
+        "MSDS"
+      ],
+      "notes": "همراه با مونو اتیلن گلایکول برای تولید PET مصرف می‌شود."
+    },
+    {
+      "code": "29053100",
+      "chapter": "29",
+      "nameFa": "مونو اتیلن گلایکول (MEG)",
+      "nameEn": "Ethylene glycol (ethanediol)",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 490,
+      "usdMax": 640,
+      "permits": [
+        "سامانه ثامن (در موارد مشمول)",
+        "MSDS"
+      ],
+      "notes": "از اقلام مهم صادراتی پتروشیمی‌های عسلویه و ماهشهر."
+    },
+    {
+      "code": "39031100",
+      "chapter": "39",
+      "nameFa": "پلی‌استایرن انبساطی (EPS)",
+      "nameEn": "Polystyrene, expansible",
+      "category": "پلاستیک و شیمیایی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 1120,
+      "usdMax": 1450,
+      "permits": [
+        "استاندارد",
+        "MSDS"
+      ],
+      "notes": "در تولید بلوک‌های فومی سقفی و عایق بسته‌بندی استفاده می‌شود."
+    },
+    {
+      "code": "41051000",
+      "chapter": "41",
+      "nameFa": "سالامبور و پوست گوسفندی نیم‌دباغی‌شده",
+      "nameEn": "Tanned or crust skins of sheep/lambs (Salambor)",
+      "category": "نساجی و فرش",
+      "flow": "export",
+      "unit": "تعداد جلد / کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 2.5,
+      "usdMax": 7.5,
+      "permits": [
+        "دامپزشکی",
+        "گواهی بهداشت"
+      ],
+      "notes": "چرم آماده و وت‌بلو ارزش بالاتری نسبت به سالامبور دارد."
+    },
+    {
+      "code": "61091000",
+      "chapter": "61",
+      "nameFa": "تی‌شرت و زیرپوش کشباف پنبه‌ای",
+      "nameEn": "T-shirts, singlets and vests, knitted, cotton",
+      "category": "نساجی و فرش",
+      "flow": "both",
+      "unit": "کیلوگرم / عدد",
+      "dutyPercent": 55,
+      "usdMin": 7.5,
+      "usdMax": 24,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "پوشاک تجاری مشمول مقررات کنترل‌شده واردات و حقوق ورودی بالا است."
+    },
+    {
+      "code": "64039900",
+      "chapter": "64",
+      "nameFa": "کفش چرمی و رویه چرم طبیعی",
+      "nameEn": "Footwear with outer soles of rubber/plastics, leather uppers",
+      "category": "نساجی و فرش",
+      "flow": "export",
+      "unit": "جفت",
+      "dutyPercent": 0,
+      "usdMin": 9,
+      "usdMax": 32,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "صنعت کفش تبریز و تهران صادرات فعالی به منطقه دارند."
+    },
+    {
+      "code": "72021100",
+      "chapter": "72",
+      "nameFa": "فرومنگنز پرکربن",
+      "nameEn": "Ferro-manganese, >2% carbon",
+      "category": "فلزات و فولاد",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 5,
+      "usdMin": 1050,
+      "usdMax": 1480,
+      "permits": [
+        "استاندارد",
+        "گواهی آنالیز"
+      ],
+      "notes": "ماده افزودنی ضروری در ذوب و تولید فولاد آلیاژی."
+    },
+    {
+      "code": "72044900",
+      "chapter": "72",
+      "nameFa": "قراضه آهن و فولاد",
+      "nameEn": "Other ferrous waste and scrap",
+      "category": "فلزات و فولاد",
+      "flow": "import",
+      "unit": "تن",
+      "dutyPercent": 1,
+      "usdMin": 340,
+      "usdMax": 430,
+      "permits": [
+        "مجوز پرتوسنجی (انرژی اتمی)",
+        "محیط زیست"
+      ],
+      "notes": "تمامی محموله‌های قراضه فلزی مستلزم تایید نبود آلودگی رادیواکتیو هستند."
+    },
+    {
+      "code": "73181500",
+      "chapter": "73",
+      "nameFa": "پیچ و مهره فولادی صنعتی",
+      "nameEn": "Threaded screws and bolts of iron or steel",
+      "category": "فلزات و فولاد",
+      "flow": "import",
+      "unit": "کیلوگرم",
+      "dutyPercent": 15,
+      "usdMin": 1.8,
+      "usdMax": 6.5,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "کلاس استحکام (۸.۸، ۱۰.۹، استنلس ۳۰۴) قیمت را تغییر می‌دهد."
+    },
+    {
+      "code": "84818000",
+      "chapter": "84",
+      "nameFa": "شیرآلات صنعتی و ساختمانی",
+      "nameEn": "Taps, cocks, valves for pipes, boilers, tanks",
+      "category": "ماشین‌آلات",
+      "flow": "both",
+      "unit": "کیلوگرم / عدد",
+      "dutyPercent": 15,
+      "usdMin": 6,
+      "usdMax": 180,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "جنس بدنه (برنجی، چدنی، استیل ضدزنگ) در کد و ارزش تاثیر مستقیم دارد."
+    },
+    {
+      "code": "84821000",
+      "chapter": "84",
+      "nameFa": "بلبرینگ و رولبرینگ صنعتی",
+      "nameEn": "Ball bearings",
+      "category": "ماشین‌آلات",
+      "flow": "import",
+      "unit": "عدد / کیلوگرم",
+      "dutyPercent": 5,
+      "usdMin": 2,
+      "usdMax": 140,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "برند (SKF، FAG، NSK و برندهای چینی) تفاوت قیمت محسوسی ایجاد می‌کند."
+    },
+    {
+      "code": "85371000",
+      "chapter": "85",
+      "nameFa": "تابلو برق، کنترل و توزیع (تا ۱۰۰۰ ولت)",
+      "nameEn": "Boards, panels, consoles for electric control",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "both",
+      "unit": "دستگاه",
+      "dutyPercent": 15,
+      "usdMin": 280,
+      "usdMax": 9500,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "تجهیزات نصب‌شده (کلید، PLC و درایو) ارزش هر تابلو را مشخص می‌کنند."
+    },
+    {
+      "code": "85235100",
+      "chapter": "85",
+      "nameFa": "حافظه فلش (USB) و SSD",
+      "nameEn": "Solid-state non-volatile storage devices (SSD/USB)",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "عدد",
+      "dutyPercent": 5,
+      "usdMin": 4.5,
+      "usdMax": 180,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "ظرفیت (۶۴ گیگ تا ۴ ترابایت) و نوع رابط NVMe مبنای قیمت است."
+    },
+    {
+      "code": "85285200",
+      "chapter": "85",
+      "nameFa": "مانیتور کامپیوتر (LCD / LED)",
+      "nameEn": "Monitors capable of connecting directly to ADP machine",
+      "category": "الکترونیک و دیجیتال",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 15,
+      "usdMin": 68,
+      "usdMax": 680,
+      "permits": [
+        "استاندارد"
+      ],
+      "notes": "سایز صفحه (۲۲ تا ۴۹ اینچ) و نرخ نوسازی تصویر قیمت را تغییر می‌دهد."
+    },
+    {
+      "code": "87112000",
+      "chapter": "87",
+      "nameFa": "موتورسیکلت بنزینی (۵۰ تا ۲۵۰ سی‌سی)",
+      "nameEn": "Motorcycles, 50cc–250cc",
+      "category": "خودرو و قطعات",
+      "flow": "import",
+      "unit": "دستگاه",
+      "dutyPercent": 40,
+      "usdMin": 550,
+      "usdMax": 2400,
+      "permits": [
+        "استاندارد",
+        "محیط زیست",
+        "راهور"
+      ],
+      "notes": "بخش عمده واردات به‌صورت قطعات منفصله (CKD) جهت مونتاژ داخل انجام می‌شود."
+    },
+    {
+      "code": "38221900",
+      "chapter": "38",
+      "nameFa": "کیت‌ها و معرف‌های تشخیصی آزمایشگاهی",
+      "nameEn": "Diagnostic or laboratory reagents",
+      "category": "دارو و بهداشتی",
+      "flow": "import",
+      "unit": "بسته / کیلوگرم",
+      "dutyPercent": 4,
+      "usdMin": 35,
+      "usdMax": 850,
+      "permits": [
+        "اداره کل تجهیزات پزشکی (imed.ir)"
+      ],
+      "notes": "نیازمند حمل با زنجیره سرد (Cold Chain) در اکثر کیت‌های تخصصی."
+    },
+    {
+      "code": "27101211",
+      "chapter": "27",
+      "nameFa": "حلال‌های نفتی سبک (مثل حلال ۴۰۲)",
+      "nameEn": "Light petroleum solvents (White Spirit / Solvent 402)",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 560,
+      "usdMax": 790,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "استاندارد نفتی"
+      ],
+      "notes": "مشمول کامل رصد و صدور کد رهگیری سامانه ثامن پیش از خروج از گمرک."
+    },
+    {
+      "code": "27121000",
+      "chapter": "27",
+      "nameFa": "وازلین (ژله نفتی بهداشتی و صنعتی)",
+      "nameEn": "Petroleum jelly",
+      "category": "نفت و پتروشیمی",
+      "flow": "export",
+      "unit": "تن",
+      "dutyPercent": 0,
+      "usdMin": 740,
+      "usdMax": 1220,
+      "permits": [
+        "سامانه ثامن (الزامی)",
+        "آنالیز آزمایشگاهی",
+        "استاندارد"
+      ],
+      "notes": "گرید دارویی و بهداشتی سفید نسبت به صنعتی زرد ارزش بالاتری دارد."
+    },
+    {
+      "code": "12119090",
+      "chapter": "12",
+      "nameFa": "گیاهان دارویی خشک (شیرین‌بیان، گل‌گاوزبان، آویشن)",
+      "nameEn": "Plants used in perfumery/pharmacy, dried",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم",
+      "dutyPercent": 0,
+      "usdMin": 2.5,
+      "usdMax": 14,
+      "permits": [
+        "قرنطینه نباتی",
+        "بهداشت"
+      ],
+      "notes": "صادرات عصاره و اسانس ارزش افزوده بیشتری ایجاد می‌کند."
+    },
+    {
+      "code": "33012900",
+      "chapter": "33",
+      "nameFa": "گلاب و اسانس‌های طبیعی گیاهی",
+      "nameEn": "Essential oils (e.g. rose water/oil)",
+      "category": "کشاورزی و خشکبار",
+      "flow": "export",
+      "unit": "کیلوگرم / لیتر",
+      "dutyPercent": 0,
+      "usdMin": 1.8,
+      "usdMax": 18,
+      "permits": [
+        "سازمان غذا و دارو",
+        "استاندارد"
+      ],
+      "notes": "اسانس خالص گل محمدی (Rose Oil) قیمتی بسیار بالاتر (هزاران دلار در کیلو) دارد."
+    }
+  ]
+}

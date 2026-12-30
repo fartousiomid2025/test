@@ -1,0 +1,6 @@
+{
+  "name": "سامانه اظهارنامه صادراتی EPL",
+  "description": "فرم کامل اظهارنامه صادراتی (epl template)، آزمون عملی ۲۰۰ سناریویی، تکمیل هوشمند صوتی آفلاین با مدیریت جداگانه بسته صوتی و بایگانی.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
